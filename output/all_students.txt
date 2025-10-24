@@ -1,0 +1,5 @@
+John Doe 8.500000
+Jane Smith 4.500000
+Mike Johnson 7.000000
+Sarah Wilson 9.200000
+Tom Brown 3.800000
